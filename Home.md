@@ -6,16 +6,15 @@
 * [Geeks for Geeks Data Structures](https://www.geeksforgeeks.org/data-structures/)
 
 The following programs cover the basics of Java, from print('Hello World') to Data Structures. The program is based off of various online tutorials and books. I will keep updating the list of books and authors. Licensed under a Creative Commons license.
-
+https://github.com/dlamh19/Java-DataStructures/wiki/_new
 ## Complete Java Basics
-- [ ] Hello, World!
-- [ ] Booleans
-- [ ] Control Flow
-- [ ] If Statements
-- [ ] For Loops
-- [ ] While Loops
+- [ ] [Hello, World!](https://github.com/dlamh19/Java-DataStructures/blob/master/Arrays/arrays.java)
+- [ ] [Booleans](https://github.com/dlamh19/Java-DataStructures/blob/master/Boolean/booleanData.java)
+- [ ] [Control Flow](https://github.com/dlamh19/Java-DataStructures/blob/master/Control%20Flow%20(If%20Else-Switch)/controlFlow.java)
+- [ ] [For Loops](https://github.com/dlamh19/Java-DataStructures/blob/master/For%20Loops/forLoops.java)
+- [ ] [While Loops](https://github.com/dlamh19/Java-DataStructures/tree/master/While%20Loops)
 - [ ] Functions
-- [ ] Strings
+- [ ] [Strings](https://github.com/dlamh19/Java-DataStructures/tree/master/Strings)
 
 ## Data Structures and Algorithms
 - [ ] Stacks
