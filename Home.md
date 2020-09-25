@@ -6,7 +6,7 @@
 * [Geeks for Geeks Data Structures](https://www.geeksforgeeks.org/data-structures/)
 
 The following programs cover the basics of Java, from print('Hello World') to Data Structures. The program is based off of various online tutorials and books. I will keep updating the list of books and authors. Licensed under a Creative Commons license.
-https://github.com/dlamh19/Java-DataStructures/wiki/_new
+
 ## Complete Java Basics
 - [x] [Hello, World!](https://github.com/dlamh19/Java-DataStructures/blob/master/Arrays/arrays.java)
 - [x] [Booleans](https://github.com/dlamh19/Java-DataStructures/blob/master/Boolean/booleanData.java)
