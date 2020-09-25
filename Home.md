@@ -30,6 +30,14 @@ The following programs cover the basics of Java, from print('Hello World') to Da
 - [ ] Heaps
 - [ ] Hash Table
 - [ ] Sorting Algorithms
+  - [ ] Insertion Sort
+  - [ ] Binary Sort
+  - [ ] Selection Sort
+  - [ ] Merge Sort
+  - [ ] Bubble Sort
+- [ ] Topological Sorting
+- [ ] Dijkstra Algorithm
+- [ ] BFS and DFS
 
 
 
