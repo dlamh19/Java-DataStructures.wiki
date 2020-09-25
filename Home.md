@@ -9,9 +9,27 @@ The following programs cover the basics of Java, from print('Hello World') to Da
 
 ## Complete Java Basics
 - [ ] Hello, World!
-- [ ] Hello, World!
-- [ ] Hello, World!
-- [ ] Hello, World!
+- [ ] Booleans
+- [ ] Control Flow
+- [ ] If Statements
+- [ ] For Loops
+- [ ] While Loops
+- [ ] Functions
+- [ ] Strings
 
 ## Data Structures and Algorithms
+- [ ] Stacks
+- [ ] Queues
+- [ ] LinkedList
+- [ ] Binary Tree
+- [ ] Binary Search Tree
+- [ ] AVL Tree
+- [ ] Sets
+- [ ] Graphs
+- [ ] Maps
+- [ ] Heaps
+- [ ] Hash Table
+- [ ] Sorting Algorithms
+
+
 
