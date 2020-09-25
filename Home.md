@@ -1,0 +1,17 @@
+# Java Basics & Data Structures
+
+## References
+* [Rutgers CS112 Data Structures](https://github.com/USMC1941/CS112-Rutgers)
+* [Cracking the Code Interview](http://www.crackingthecodinginterview.com/)
+* [Geeks for Geeks Data Structures](https://www.geeksforgeeks.org/data-structures/)
+
+The following programs cover the basics of Java, from print('Hello World') to Data Structures. The program is based off of various online tutorials and books. I will keep updating the list of books and authors. Licensed under a Creative Commons license.
+
+## Complete Java Basics
+- [ ] Hello, World!
+- [ ] Hello, World!
+- [ ] Hello, World!
+- [ ] Hello, World!
+
+## Data Structures and Algorithms
+
